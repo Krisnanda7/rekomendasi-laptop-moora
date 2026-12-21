@@ -1,0 +1,1030 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPK Pemilihan Laptop — Metode MOORA</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cea8d8e066f0993c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#0F172A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E293B',
+        'light-on-primary-container': '#F8FAFC',
+        'light-secondary': '#006C4E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D1FAE5',
+        'light-on-secondary-container': '#065F46',
+        'light-tertiary': '#334155',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E2E8F0',
+        'light-on-tertiary-container': '#1E293B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#1E293B',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#94A3B8',
+        'dark-primary': '#BEC6E0',
+        'dark-on-primary': '#283044',
+        'dark-primary-container': '#0F172A',
+        'dark-on-primary-container': '#798098',
+        'dark-secondary': '#7BD8B1',
+        'dark-on-secondary': '#003827',
+        'dark-secondary-container': '#017756',
+        'dark-on-secondary-container': '#9DFBD1',
+        'dark-tertiary': '#DEC29A',
+        'dark-on-tertiary': '#3E2D11',
+        'dark-tertiary-container': '#231500',
+        'dark-on-tertiary-container': '#957D5A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#031427',
+        'dark-on-background': '#D3E4FE',
+        'dark-surface': '#031427',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#000F21',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#D3E4FE',
+        'dark-surface-variant': '#45464D',
+        'dark-on-surface-variant': '#C6C6CD',
+        'dark-outline': '#909097',
+        'dark-outline-variant': '#45464D',
+        'dark-inverse-surface': '#D3E4FE',
+        'dark-inverse-on-surface': '#213145',
+        'dark-inverse-primary': '#565E74',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    input[type="number"]::-webkit-inner-spin-button,
+    input[type="number"]::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+    input[type="number"] {
+      -moz-appearance: textfield;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col">
+    <!-- Top Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-lg flex flex-col lg:flex-row lg:items-center lg:justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">analytics</span>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">SPK Pemilihan Laptop — Metode MOORA</h1>
+          </div>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Acuan data Desember 2026 · RAM ≥ 16 GB, SSD ≥ 512 GB, Harga ≤ Rp14,0 jt</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <!-- Weight Preset Pills -->
+          <div class="flex flex-wrap items-center gap-gutter-xs p-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant" role="group" aria-label="Preset Bobot Sensitivitas">
+            <button type="button" data-preset="S0" class="preset-pill px-gutter-md py-gutter-xs rounded-full font-label text-label-sm bg-light-primary text-light-on-primary transition-colors duration-state-change">S0 Default</button>
+            <button type="button" data-preset="S1" class="preset-pill px-gutter-md py-gutter-xs rounded-full font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">S1 Baterai</button>
+            <button type="button" data-preset="S2" class="preset-pill px-gutter-md py-gutter-xs rounded-full font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">S2 Harga</button>
+            <button type="button" data-preset="S3" class="preset-pill px-gutter-md py-gutter-xs rounded-full font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">S3 Prosesor</button>
+            <button type="button" data-preset="S4" class="preset-pill px-gutter-md py-gutter-xs rounded-full font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">S4 RAM</button>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <!-- Reset Data -->
+            <button id="btn-reset" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant" aria-hidden="true">restart_alt</span>
+              <span data-design-text-token="label-lg">Reset Data</span>
+            </button>
+
+            <!-- Export CSV -->
+            <button id="btn-export-csv" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant" aria-hidden="true">table_view</span>
+              <span data-design-text-token="label-lg">Export CSV</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Workspace -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Top Grid: Section 1 (Kriteria & Bobot) + Section 3 Summary/Ranking or stacked cleanly -->
+      <!-- Section 1 & Section 2 stacked for generous table breathing room, or Section 1 beside Section 3? Let's follow the exact 1 -> 2 -> 3 -> 4 layout order! -->
+
+      <!-- Section 1: Kriteria & Bobot -->
+      <section aria-labelledby="sec-kriteria-title" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+          <div>
+            <h2 id="sec-kriteria-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">1. Kriteria &amp; Bobot</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Atur bobot kepentingan (Σw = 1.00) untuk 6 kriteria penilaian mahasiswa Informatika.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <span id="weight-status-pill" data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-secondary/30 font-label text-label-sm">
+              <span id="weight-status-icon" class="material-symbols-outlined text-[15px]" aria-hidden="true">check_circle</span>
+              <span id="weight-status-text" data-design-text-token="label-sm" class="tabular-nums">Total Bobot: 1.00 / Valid</span>
+            </span>
+
+            <button id="btn-hitung" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg border border-light-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 disabled:opacity-40 disabled:cursor-not-allowed transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[17px]" aria-hidden="true">calculate</span>
+              <span data-design-text-token="label-lg">Hitung MOORA</span>
+            </button>
+          </div>
+        </div>
+
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="mt-gutter-lg overflow-x-auto rounded border border-light-outline-variant">
+          <table class="w-full border-collapse text-left">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant w-20">Kode</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Nama Kriteria</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant w-28">Satuan</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant w-28">Sifat</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right w-40">Bobot (w)</th>
+              </tr>
+            </thead>
+            <tbody id="criteria-tbody" class="divide-y divide-light-outline-variant">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+        <p id="weight-error-msg" class="mt-gutter-sm font-body text-body-sm text-light-error" hidden>
+          Total bobot harus sama dengan 1.00 dan setiap bobot harus lebih besar dari 0 untuk menghitung peringkat MOORA.
+        </p>
+      </section>
+
+      <!-- Section 2: Matriks Keputusan Alternatif -->
+      <section aria-labelledby="sec-matriks-title" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-xl">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+          <div>
+            <h2 id="sec-matriks-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">2. Matriks Keputusan Alternatif</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Nilai mentah Xᵢⱼ per kandidat laptop. Nilai nol atau negatif akan ditandai tidak valid.</p>
+          </div>
+          <button id="btn-add-alt" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[17px] text-light-on-surface-variant" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">Tambah Alternatif</span>
+          </button>
+        </div>
+
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="mt-gutter-lg overflow-x-auto rounded border border-light-outline-variant">
+          <table class="w-full border-collapse text-left min-w-[820px]">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant w-16">Kode</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant min-w-[220px]">Alternatif Laptop</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C1 Harga (Rp jt)</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C2 CPU Mark</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C3 RAM (GB)</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C4 SSD (GB)</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C5 Baterai (Wh)</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C6 Berat (kg)</th>
+                <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-center w-12"><span class="sr-only">Aksi</span></th>
+              </tr>
+            </thead>
+            <tbody id="matrix-tbody" class="divide-y divide-light-outline-variant">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+        <p id="matrix-error-msg" class="mt-gutter-sm font-body text-body-sm text-light-error" hidden>
+          Terdapat sel dengan nilai ≤ 0 atau kosong. Perbaiki nilai matriks sebelum menghitung ulang.
+        </p>
+      </section>
+
+      <!-- Section 3: Hasil Peringkat MOORA -->
+      <section aria-labelledby="sec-hasil-title" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-xl">
+        <div class="pb-gutter-lg border-b border-light-outline-variant flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-sm">
+          <div>
+            <h2 id="sec-hasil-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">3. Hasil Peringkat MOORA</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Nilai optimasi <span class="font-mono">yᵢ = Σ(Benefit) − Σ(Cost)</span> diurutkan dari tertinggi ke terendah.</p>
+          </div>
+          <span id="active-scenario-label" class="font-mono text-mono-sm text-light-on-surface-variant bg-light-surface-container-low px-gutter-md py-gutter-xs rounded border border-light-outline-variant">Skenario: S0 Default</span>
+        </div>
+
+        <!-- Rank #1 Summary Banner -->
+        <article id="rank1-banner" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="mt-gutter-lg rounded-md border border-light-secondary bg-light-secondary-container p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-lg">
+          <div class="flex items-start gap-gutter-md">
+            <div class="w-10 h-10 rounded-full bg-light-secondary text-light-on-secondary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">workspace_premium</span>
+            </div>
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-on-secondary-container">Rekomendasi Peringkat #1</span>
+              <h3 id="rank1-name" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface mt-gutter-xs">Advan Workplus</h3>
+              <p id="rank1-delta" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-secondary-container mt-gutter-xs tabular-nums">+0.0084 vs Axioo Hype R5 OLED</p>
+            </div>
+          </div>
+          <div class="sm:text-right border-t sm:border-t-0 pt-gutter-md sm:pt-0 border-light-secondary/20">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-secondary-container block">Nilai Optimasi yᵢ</span>
+            <span id="rank1-yi" data-design-text-token="mono-lg" class="font-mono text-mono-lg tabular-nums text-light-secondary">0.2224</span>
+          </div>
+        </article>
+
+        <!-- Ranking Table -->
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="mt-gutter-lg overflow-x-auto rounded border border-light-outline-variant">
+          <table class="w-full border-collapse text-left">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant w-28">Peringkat</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Alternatif</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">Benefit (Σw·r⁺)</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">Cost (Σw·r⁻)</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">Nilai yᵢ</th>
+              </tr>
+            </thead>
+            <tbody id="ranking-tbody" class="divide-y divide-light-outline-variant">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Subtle Source / Assumption Note Drawer -->
+        <div class="mt-gutter-lg">
+          <button id="btn-toggle-notes" type="button" aria-expanded="false" aria-controls="assumption-drawer" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-lg py-gutter-sm hover:bg-light-surface-container transition-colors duration-state-change flex items-center justify-between text-left">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">info</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Catatan Sumber Data &amp; Asumsi Metodologi</span>
+            </div>
+            <span id="notes-chevron" class="material-symbols-outlined text-[18px] text-light-on-surface-variant transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+          </button>
+          <div id="assumption-drawer" hidden class="mt-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg">
+            <ul class="list-disc pl-gutter-lg flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-surface-variant">
+              <li>Harga mengacu pada harga resmi/ritel Indonesia per Desember 2026 dalam satuan juta Rupiah (Rp jt).</li>
+              <li>Skor prosesor menggunakan acuan PassMark CPU Mark (multi-thread benchmark) untuk representasi beban kompilasi dan virtualisasi mahasiswa Informatika.</li>
+              <li>Normalisasi vektor MOORA dihitung dengan rumus <span class="font-mono text-light-on-surface">rᵢⱼ = xᵢⱼ / √(Σ xᵢⱼ²)</span>, kemudian dikalikan bobot kriteria masing-masing.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Audit Perhitungan & Sensitivitas -->
+      <section aria-labelledby="sec-audit-title" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-xl">
+        <div class="pb-gutter-lg border-b border-light-outline-variant">
+          <h2 id="sec-audit-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">4. Audit Perhitungan &amp; Sensitivitas</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Transparansi langkah matematis MOORA dan perbandingan stabilitas peringkat terhadap 5 skenario bobot (S0–S4).</p>
+        </div>
+
+        <div class="mt-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Left: Segmented Tabs for Calculation Audit -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md min-w-0">
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+              <div role="tablist" aria-label="Audit Perhitungan MOORA" class="inline-flex flex-wrap items-center gap-gutter-xs p-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant">
+                <button role="tab" id="tab-penyebut" aria-selected="true" aria-controls="panel-penyebut" tabindex="0" class="audit-tab px-gutter-md py-gutter-xs rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Penyebut √(Σx²)</span>
+                </button>
+                <button role="tab" id="tab-normalisasi" aria-selected="false" aria-controls="panel-normalisasi" tabindex="-1" class="audit-tab px-gutter-md py-gutter-xs rounded-sm bg-transparent text-light-on-surface-variant border border-transparent hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Matriks Normalisasi (R)</span>
+                </button>
+                <button role="tab" id="tab-terbobot" aria-selected="false" aria-controls="panel-terbobot" tabindex="-1" class="audit-tab px-gutter-md py-gutter-xs rounded-sm bg-transparent text-light-on-surface-variant border border-transparent hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Matriks Terbobot</span>
+                </button>
+              </div>
+
+              <!-- Panel 1: Penyebut -->
+              <div role="tabpanel" id="panel-penyebut" aria-labelledby="tab-penyebut" tabindex="0" class="audit-panel mt-gutter-md overflow-x-auto rounded border border-light-outline-variant">
+                <table class="w-full border-collapse text-left">
+                  <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <tr>
+                      <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Kriteria</th>
+                      <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">Σ(xᵢⱼ²)</th>
+                      <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">Penyebut √(Σx²)</th>
+                    </tr>
+                  </thead>
+                  <tbody id="denom-tbody" class="divide-y divide-light-outline-variant">
+                    <!-- Populated by JS -->
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Panel 2: Matriks Normalisasi (R) -->
+              <div role="tabpanel" id="panel-normalisasi" aria-labelledby="tab-normalisasi" tabindex="0" hidden class="audit-panel mt-gutter-md overflow-x-auto rounded border border-light-outline-variant">
+                <table class="w-full border-collapse text-left">
+                  <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <tr>
+                      <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Alt</th>
+                      <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C1</th>
+                      <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C2</th>
+                      <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C3</th>
+                      <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C4</th>
+                      <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C5</th>
+                      <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C6</th>
+                    </tr>
+                  </thead>
+                  <tbody id="norm-tbody" class="divide-y divide-light-outline-variant">
+                    <!-- Populated by JS -->
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Panel 3: Matriks Terbobot -->
+              <div role="tabpanel" id="panel-terbobot" aria-labelledby="tab-terbobot" tabindex="0" hidden class="audit-panel mt-gutter-md overflow-x-auto rounded border border-light-outline-variant">
+                <table class="w-full border-collapse text-left">
+                  <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <tr>
+                      <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Alt</th>
+                      <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C1 (−)</th>
+                      <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C2 (+)</th>
+                      <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C3 (+)</th>
+                      <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C4 (+)</th>
+                      <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C5 (+)</th>
+                      <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">C6 (−)</th>
+                    </tr>
+                  </thead>
+                  <tbody id="weighted-tbody" class="divide-y divide-light-outline-variant">
+                    <!-- Populated by JS -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Sensitivity Chart S0-S4 -->
+          <div class="lg:col-span-5 rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Grafik Sensitivitas yᵢ (S0–S4)</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Perbandingan skor yᵢ lintas skenario bobot</p>
+              </div>
+            </div>
+
+            <div id="sensitivity-chart-container" class="w-full bg-light-surface-container-lowest rounded border border-light-outline-variant p-gutter-md">
+              <!-- SVG Chart rendered by JS -->
+            </div>
+
+            <div id="sensitivity-legend" class="flex flex-wrap gap-x-gutter-lg gap-y-gutter-xs pt-gutter-xs">
+              <!-- Legend rendered by JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- CSV Preview Modal (in-page, no Blob/download link) -->
+    <div id="csv-modal" hidden class="fixed inset-0 z-50 bg-light-primary/40 flex items-center justify-center p-gutter-lg" role="dialog" aria-modal="true" aria-labelledby="csv-modal-title">
+      <div class="w-full max-w-2xl rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-md">
+          <h3 id="csv-modal-title" class="font-headline text-headline-md text-light-on-surface">Pratinjau Data CSV — Peringkat MOORA</h3>
+          <button id="btn-close-csv" type="button" aria-label="Tutup pratinjau CSV" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <pre id="csv-preview-text" class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface overflow-x-auto max-h-72"></pre>
+        <div class="flex items-center justify-end gap-gutter-sm">
+          <span id="csv-copy-feedback" class="font-body text-body-sm text-light-secondary mr-auto" hidden>Disalin ke clipboard.</span>
+          <button id="btn-copy-csv" type="button" class="px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">Salin CSV</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const PRESETS = {
+        S0: { label: 'S0 Default', weights: [0.20, 0.20, 0.20, 0.20, 0.10, 0.10] },
+        S1: { label: 'S1 Baterai', weights: [0.15, 0.15, 0.15, 0.15, 0.30, 0.10] },
+        S2: { label: 'S2 Harga', weights: [0.35, 0.15, 0.15, 0.15, 0.10, 0.10] },
+        S3: { label: 'S3 Prosesor', weights: [0.15, 0.35, 0.15, 0.15, 0.10, 0.10] },
+        S4: { label: 'S4 RAM', weights: [0.15, 0.15, 0.35, 0.15, 0.10, 0.10] }
+      };
+
+      const DEFAULT_CRITERIA = [
+        { code: 'C1', name: 'Harga', unit: 'Rp jt', type: 'Cost', weight: 0.20 },
+        { code: 'C2', name: 'Prosesor CPU Mark', unit: 'Skor', type: 'Benefit', weight: 0.20 },
+        { code: 'C3', name: 'Kapasitas RAM GB', unit: 'GB', type: 'Benefit', weight: 0.20 },
+        { code: 'C4', name: 'Kapasitas SSD GB', unit: 'GB', type: 'Benefit', weight: 0.20 },
+        { code: 'C5', name: 'Kapasitas Baterai Wh', unit: 'Wh', type: 'Benefit', weight: 0.10 },
+        { code: 'C6', name: 'Berat kg', unit: 'kg', type: 'Cost', weight: 0.10 }
+      ];
+
+      const DEFAULT_ALTERNATIVES = [
+        { code: 'A1', name: 'ASUS Vivobook 14 A1405VA', values: [13.999, 16708, 16, 512, 42, 1.60] },
+        { code: 'A2', name: 'Lenovo IdeaPad Slim 3 14IRH10', values: [13.999, 16708, 16, 512, 50, 1.39] },
+        { code: 'A3', name: 'HP 14-ep1155TU', values: [10.950, 14812, 16, 512, 41, 1.40] },
+        { code: 'A4', name: 'Advan Workplus', values: [7.099, 18017, 16, 512, 58, 1.40] },
+        { code: 'A5', name: 'Axioo Hype R5 OLED', values: [11.499, 12376, 24, 512, 60, 0.94] }
+      ];
+
+      let criteria = JSON.parse(JSON.stringify(DEFAULT_CRITERIA));
+      let alternatives = JSON.parse(JSON.stringify(DEFAULT_ALTERNATIVES));
+      let activePreset = 'S0';
+      let lastResults = null;
+
+      // DOM refs
+      const criteriaTbody = document.getElementById('criteria-tbody');
+      const matrixTbody = document.getElementById('matrix-tbody');
+      const rankingTbody = document.getElementById('ranking-tbody');
+      const denomTbody = document.getElementById('denom-tbody');
+      const normTbody = document.getElementById('norm-tbody');
+      const weightedTbody = document.getElementById('weighted-tbody');
+
+      const weightStatusPill = document.getElementById('weight-status-pill');
+      const weightStatusIcon = document.getElementById('weight-status-icon');
+      const weightStatusText = document.getElementById('weight-status-text');
+      const weightErrorMsg = document.getElementById('weight-error-msg');
+      const matrixErrorMsg = document.getElementById('matrix-error-msg');
+      const btnHitung = document.getElementById('btn-hitung');
+      const activeScenarioLabel = document.getElementById('active-scenario-label');
+
+      const rank1Name = document.getElementById('rank1-name');
+      const rank1Delta = document.getElementById('rank1-delta');
+      const rank1Yi = document.getElementById('rank1-yi');
+
+      const chartContainer = document.getElementById('sensitivity-chart-container');
+      const legendContainer = document.getElementById('sensitivity-legend');
+
+      function computeMoora(alts, crit, weightsOverride) {
+        const w = weightsOverride || crit.map(c => c.weight);
+        const m = alts.length;
+        const n = crit.length;
+
+        const sumSq = new Array(n).fill(0);
+        for (let j = 0; j < n; j++) {
+          for (let i = 0; i < m; i++) {
+            const v = alts[i].values[j];
+            sumSq[j] += v * v;
+          }
+        }
+        const denom = sumSq.map(s => Math.sqrt(s));
+
+        const norm = alts.map(a =>
+          a.values.map((v, j) => (denom[j] > 0 ? v / denom[j] : 0))
+        );
+
+        const weighted = norm.map(row =>
+          row.map((r, j) => r * w[j])
+        );
+
+        const scores = alts.map((a, i) => {
+          let benefit = 0;
+          let cost = 0;
+          for (let j = 0; j < n; j++) {
+            if (crit[j].type === 'Benefit') benefit += weighted[i][j];
+            else cost += weighted[i][j];
+          }
+          return {
+            code: a.code,
+            name: a.name,
+            benefit,
+            cost,
+            yi: benefit - cost,
+            normRow: norm[i],
+            weightedRow: weighted[i]
+          };
+        });
+
+        const ranked = [...scores].sort((a, b) => b.yi - a.yi);
+        return { sumSq, denom, scores, ranked };
+      }
+
+      function validateWeights() {
+        let sum = 0;
+        let hasInvalid = false;
+        criteria.forEach(c => {
+          if (isNaN(c.weight) || c.weight <= 0) hasInvalid = true;
+          sum += isNaN(c.weight) ? 0 : c.weight;
+        });
+        const isSumValid = Math.abs(sum - 1.0) < 0.001;
+        const valid = isSumValid && !hasInvalid;
+
+        weightStatusText.textContent = `Total Bobot: ${sum.toFixed(2)} / ${valid ? 'Valid' : 'Tidak Valid'}`;
+        if (valid) {
+          weightStatusPill.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-secondary/30 font-label text-label-sm';
+          weightStatusIcon.textContent = 'check_circle';
+          weightErrorMsg.hidden = true;
+        } else {
+          weightStatusPill.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container border border-light-error/30 font-label text-label-sm';
+          weightStatusIcon.textContent = 'error';
+          weightErrorMsg.hidden = false;
+        }
+        return valid;
+      }
+
+      function validateMatrix() {
+        let valid = true;
+        alternatives.forEach(a => {
+          a.values.forEach(v => {
+            if (isNaN(v) || v <= 0) valid = false;
+          });
+        });
+        matrixErrorMsg.hidden = valid;
+        return valid;
+      }
+
+      function renderCriteria() {
+        criteriaTbody.innerHTML = criteria.map((c, idx) => {
+          const isBad = isNaN(c.weight) || c.weight <= 0;
+          const badgeClass = c.type === 'Benefit'
+            ? 'bg-light-surface-container-low text-light-on-surface border-light-outline-variant'
+            : 'bg-light-surface-container text-light-on-surface-variant border-light-outline-variant';
+          return `
+            <tr class="hover:bg-light-surface-container-low/60 transition-colors duration-state-change">
+              <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface-variant">${c.code}</td>
+              <td class="px-gutter-md py-gutter-sm font-body text-body-md font-medium text-light-on-surface">${c.name}</td>
+              <td class="px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface-variant">${c.unit}</td>
+              <td class="px-gutter-md py-gutter-sm">
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm border font-label text-label-sm ${badgeClass}">${c.type}</span>
+              </td>
+              <td class="px-gutter-md py-gutter-sm text-right">
+                <input
+                  type="number"
+                  step="0.01"
+                  min="0"
+                  max="1"
+                  data-weight-idx="${idx}"
+                  value="${c.weight.toFixed(2)}"
+                  aria-label="Bobot ${c.name}"
+                  class="w-24 text-right font-mono text-mono-md tabular-nums rounded-sm px-gutter-sm py-gutter-xs border ${isBad ? 'border-light-error bg-light-error-container/30 text-light-error' : 'border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface'} focus:outline-none focus:ring-1 focus:ring-light-primary"
+                />
+              </td>
+            </tr>
+          `;
+        }).join('');
+
+        criteriaTbody.querySelectorAll('input[data-weight-idx]').forEach(inp => {
+          inp.addEventListener('input', (e) => {
+            const i = Number(e.target.dataset.weightIdx);
+            criteria[i].weight = parseFloat(e.target.value);
+            activePreset = 'Custom';
+            updatePresetPills();
+            const wValid = validateWeights();
+            const mValid = validateMatrix();
+            btnHitung.disabled = !(wValid && mValid);
+            if (isNaN(criteria[i].weight) || criteria[i].weight <= 0) {
+              e.target.classList.add('border-light-error', 'bg-light-error-container/30', 'text-light-error');
+            } else {
+              e.target.classList.remove('border-light-error', 'bg-light-error-container/30', 'text-light-error');
+            }
+          });
+        });
+      }
+
+      function renderMatrix() {
+        matrixTbody.innerHTML = alternatives.map((a, rIdx) => {
+          const cells = a.values.map((v, cIdx) => {
+            const isBad = isNaN(v) || v <= 0;
+            const step = cIdx === 0 ? '0.001' : (cIdx === 5 ? '0.01' : '1');
+            const displayVal = cIdx === 0 ? (isNaN(v) ? '' : v.toFixed(3)) : (cIdx === 5 ? (isNaN(v) ? '' : v.toFixed(2)) : (isNaN(v) ? '' : v));
+            return `
+              <td class="px-gutter-sm py-gutter-sm text-right">
+                <div class="flex flex-col items-end">
+                  <input
+                    type="number"
+                    step="${step}"
+                    data-row="${rIdx}"
+                    data-col="${cIdx}"
+                    value="${displayVal}"
+                    aria-label="${a.name} ${criteria[cIdx].name}"
+                    class="w-24 text-right font-mono text-mono-md tabular-nums rounded-sm px-gutter-sm py-gutter-xs border ${isBad ? 'border-light-error bg-light-error-container/30 text-light-error' : 'border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface'} focus:outline-none focus:ring-1 focus:ring-light-primary"
+                  />
+                  ${isBad ? '<span class="font-body text-body-sm text-light-error mt-gutter-xs">Nilai &gt; 0</span>' : ''}
+                </div>
+              </td>
+            `;
+          }).join('');
+
+          return `
+            <tr class="hover:bg-light-surface-container-low/60 transition-colors duration-state-change">
+              <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface-variant">${a.code}</td>
+              <td class="px-gutter-md py-gutter-sm">
+                <input
+                  type="text"
+                  data-name-row="${rIdx}"
+                  value="${a.name}"
+                  aria-label="Nama alternatif ${a.code}"
+                  class="w-full font-body text-body-md font-medium rounded-sm px-gutter-sm py-gutter-xs border border-transparent hover:border-light-outline-variant focus:border-light-primary bg-transparent focus:bg-light-surface-container-lowest text-light-on-surface focus:outline-none"
+                />
+              </td>
+              ${cells}
+              <td class="px-gutter-sm py-gutter-sm text-center">
+                <button
+                  type="button"
+                  data-del-row="${rIdx}"
+                  aria-label="Hapus ${a.name}"
+                  ${alternatives.length <= 2 ? 'disabled' : ''}
+                  class="inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-error disabled:opacity-30 disabled:cursor-not-allowed transition-colors duration-state-change"
+                >
+                  <span class="material-symbols-outlined text-[17px]" aria-hidden="true">delete</span>
+                </button>
+              </td>
+            </tr>
+          `;
+        }).join('');
+
+        matrixTbody.querySelectorAll('input[data-row]').forEach(inp => {
+          inp.addEventListener('input', (e) => {
+            const r = Number(e.target.dataset.row);
+            const c = Number(e.target.dataset.col);
+            alternatives[r].values[c] = parseFloat(e.target.value);
+            const wValid = validateWeights();
+            const mValid = validateMatrix();
+            btnHitung.disabled = !(wValid && mValid);
+            const isBad = isNaN(alternatives[r].values[c]) || alternatives[r].values[c] <= 0;
+            if (isBad) {
+              e.target.classList.add('border-light-error', 'bg-light-error-container/30', 'text-light-error');
+            } else {
+              e.target.classList.remove('border-light-error', 'bg-light-error-container/30', 'text-light-error');
+            }
+          });
+        });
+
+        matrixTbody.querySelectorAll('input[data-name-row]').forEach(inp => {
+          inp.addEventListener('input', (e) => {
+            const r = Number(e.target.dataset.nameRow);
+            alternatives[r].name = e.target.value || `Alternatif ${alternatives[r].code}`;
+          });
+        });
+
+        matrixTbody.querySelectorAll('button[data-del-row]').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            if (alternatives.length <= 2) return;
+            const r = Number(e.currentTarget.dataset.delRow);
+            alternatives.splice(r, 1);
+            renderMatrix();
+            recalculateAndRender();
+          });
+        });
+      }
+
+      function renderResults(res) {
+        const { sumSq, denom, scores, ranked } = res;
+        const top = ranked[0];
+        const second = ranked[1];
+        const delta = second ? (top.yi - second.yi) : 0;
+
+        rank1Name.textContent = top.name;
+        rank1Yi.textContent = top.yi.toFixed(4);
+        rank1Delta.textContent = second
+          ? `+${delta.toFixed(4)} vs ${second.name}`
+          : 'Alternatif tunggal';
+
+        activeScenarioLabel.textContent = `Skenario: ${PRESETS[activePreset] ? PRESETS[activePreset].label : 'Kustom'}`;
+
+        rankingTbody.innerHTML = ranked.map((item, idx) => {
+          const isFirst = idx === 0;
+          return `
+            <tr class="${isFirst ? 'bg-light-secondary-container/40' : 'hover:bg-light-surface-container-low/60'} transition-colors duration-state-change">
+              <td class="px-gutter-md py-gutter-sm">
+                ${isFirst
+                  ? `<span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary text-light-on-secondary font-mono text-mono-sm">#1</span>`
+                  : `<span class="font-mono text-mono-md text-light-on-surface-variant pl-gutter-sm">#${idx + 1}</span>`
+                }
+              </td>
+              <td class="px-gutter-md py-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">${item.code}</span>
+                  <span class="font-body text-body-md ${isFirst ? 'font-semibold text-light-on-surface' : 'text-light-on-surface'}">${item.name}</span>
+                </div>
+              </td>
+              <td class="px-gutter-md py-gutter-sm text-right font-mono text-mono-md tabular-nums text-light-on-surface">${item.benefit.toFixed(4)}</td>
+              <td class="px-gutter-md py-gutter-sm text-right font-mono text-mono-md tabular-nums text-light-on-surface-variant">${item.cost.toFixed(4)}</td>
+              <td class="px-gutter-md py-gutter-sm text-right font-mono text-mono-md tabular-nums ${isFirst ? 'font-semibold text-light-secondary' : 'font-semibold text-light-on-surface'}">${item.yi.toFixed(4)}</td>
+            </tr>
+          `;
+        }).join('');
+
+        // Audit Panel 1: Penyebut
+        denomTbody.innerHTML = criteria.map((c, j) => `
+          <tr class="hover:bg-light-surface-container-low/60">
+            <td class="px-gutter-md py-gutter-sm font-body text-body-sm font-medium text-light-on-surface">${c.code} · ${c.name}</td>
+            <td class="px-gutter-md py-gutter-sm text-right font-mono text-mono-sm tabular-nums text-light-on-surface-variant">${sumSq[j].toLocaleString('en-US', { maximumFractionDigits: 2 })}</td>
+            <td class="px-gutter-md py-gutter-sm text-right font-mono text-mono-sm tabular-nums font-semibold text-light-on-surface">${denom[j].toFixed(4)}</td>
+          </tr>
+        `).join('');
+
+        // Audit Panel 2: Normalisasi (R)
+        normTbody.innerHTML = scores.map(s => `
+          <tr class="hover:bg-light-surface-container-low/60">
+            <td class="px-gutter-sm py-gutter-sm font-mono text-mono-sm font-semibold text-light-on-surface">${s.code}</td>
+            ${s.normRow.map(val => `<td class="px-gutter-sm py-gutter-sm text-right font-mono text-mono-sm tabular-nums text-light-on-surface">${val.toFixed(4)}</td>`).join('')}
+          </tr>
+        `).join('');
+
+        // Audit Panel 3: Matriks Terbobot
+        weightedTbody.innerHTML = scores.map(s => `
+          <tr class="hover:bg-light-surface-container-low/60">
+            <td class="px-gutter-sm py-gutter-sm font-mono text-mono-sm font-semibold text-light-on-surface">${s.code}</td>
+            ${s.weightedRow.map(val => `<td class="px-gutter-sm py-gutter-sm text-right font-mono text-mono-sm tabular-nums text-light-on-surface">${val.toFixed(4)}</td>`).join('')}
+          </tr>
+        `).join('');
+      }
+
+      function renderSensitivityChart() {
+        const scenarioKeys = ['S0', 'S1', 'S2', 'S3', 'S4'];
+        const scenarioResults = scenarioKeys.map(k => ({
+          key: k,
+          res: computeMoora(alternatives, criteria, PRESETS[k].weights)
+        }));
+
+        // Distinct editorial slate + emerald tones for alternatives
+        const palette = ['#006C4E', '#0F172A', '#475569', '#64748B', '#94A3B8', '#334155'];
+        // Highlight whichever alternative is #1 in S0 with emerald, others in slate steps
+        const s0TopCode = scenarioResults[0].res.ranked[0].code;
+        const altColors = {};
+        let slateIdx = 1;
+        alternatives.forEach(a => {
+          if (a.code === s0TopCode) {
+            altColors[a.code] = '#006C4E';
+          } else {
+            altColors[a.code] = palette[slateIdx % palette.length];
+            slateIdx++;
+          }
+        });
+
+        let maxYi = 0.25;
+        scenarioResults.forEach(sr => {
+          sr.res.scores.forEach(s => {
+            if (s.yi > maxYi) maxYi = s.yi;
+          });
+        });
+        const yMax = Math.ceil(maxYi * 20) / 20; // round up to nearest 0.05
+
+        const W = 440;
+        const H = 220;
+        const padL = 42;
+        const padR = 12;
+        const padT = 14;
+        const padB = 28;
+        const plotW = W - padL - padR;
+        const plotH = H - padT - padB;
+
+        const groupW = plotW / scenarioKeys.length;
+        const barCount = alternatives.length;
+        const barW = Math.min(14, (groupW - 16) / Math.max(barCount, 1));
+        const totalBarsW = barW * barCount + (barCount - 1) * 2;
+
+        let gridLines = '';
+        const ticks = 4;
+        for (let t = 0; t <= ticks; t++) {
+          const val = (yMax / ticks) * t;
+          const y = padT + plotH - (val / yMax) * plotH;
+          gridLines += `
+            <line x1="${padL}" y1="${y.toFixed(1)}" x2="${W - padR}" y2="${y.toFixed(1)}" stroke="#E2E8F0" stroke-width="1" />
+            <text x="${padL - 6}" y="${(y + 3).toFixed(1)}" text-anchor="end" font-family="Source Code Pro, monospace" font-size="10" fill="#64748B">${val.toFixed(2)}</text>
+          `;
+        }
+
+        let barsSvg = '';
+        scenarioResults.forEach((sr, sIdx) => {
+          const gx = padL + sIdx * groupW + (groupW - totalBarsW) / 2;
+          const lx = padL + sIdx * groupW + groupW / 2;
+          sr.res.scores.forEach((sc, aIdx) => {
+            const clampedYi = Math.max(0, sc.yi);
+            const bh = (clampedYi / yMax) * plotH;
+            const bx = gx + aIdx * (barW + 2);
+            const by = padT + plotH - bh;
+            barsSvg += `
+              <rect x="${bx.toFixed(1)}" y="${by.toFixed(1)}" width="${barW.toFixed(1)}" height="${bh.toFixed(1)}" rx="2" fill="${altColors[sc.code]}">
+                <title>${sr.key} · ${sc.name}: ${sc.yi.toFixed(4)}</title>
+              </rect>
+            `;
+          });
+          barsSvg += `
+            <text x="${lx.toFixed(1)}" y="${H - 8}" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="${sr.key === activePreset ? '#0F172A' : '#64748B'}">${sr.key}</text>
+          `;
+        });
+
+        chartContainer.innerHTML = `
+          <svg viewBox="0 0 ${W} ${H}" class="w-full h-auto block" role="img" aria-label="Grafik sensitivitas nilai yi across skenario S0 hingga S4">
+            ${gridLines}
+            ${barsSvg}
+          </svg>
+        `;
+
+        legendContainer.innerHTML = alternatives.map(a => `
+          <div class="inline-flex items-center gap-gutter-xs">
+            <span class="w-2.5 h-2.5 rounded-sm inline-block" style="background-color: ${altColors[a.code]}"></span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant">${a.code}</span>
+            <span class="font-body text-body-sm text-light-on-surface">${a.name.split(' ').slice(0, 2).join(' ')}</span>
+          </div>
+        `).join('');
+      }
+
+      function updatePresetPills() {
+        document.querySelectorAll('.preset-pill').forEach(pill => {
+          const isSelected = pill.dataset.preset === activePreset;
+          if (isSelected) {
+            pill.className = 'preset-pill px-gutter-md py-gutter-xs rounded-full font-label text-label-sm bg-light-primary text-light-on-primary transition-colors duration-state-change';
+          } else {
+            pill.className = 'preset-pill px-gutter-md py-gutter-xs rounded-full font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change';
+          }
+        });
+      }
+
+      function recalculateAndRender() {
+        const wValid = validateWeights();
+        const mValid = validateMatrix();
+        btnHitung.disabled = !(wValid && mValid);
+        if (!wValid || !mValid) return;
+
+        lastResults = computeMoora(alternatives, criteria);
+        renderResults(lastResults);
+        renderSensitivityChart();
+      }
+
+      // Event Listeners
+      document.querySelectorAll('.preset-pill').forEach(pill => {
+        pill.addEventListener('click', () => {
+          const key = pill.dataset.preset;
+          activePreset = key;
+          PRESETS[key].weights.forEach((w, i) => {
+            criteria[i].weight = w;
+          });
+          updatePresetPills();
+          renderCriteria();
+          recalculateAndRender();
+        });
+      });
+
+      btnHitung.addEventListener('click', () => {
+        recalculateAndRender();
+      });
+
+      document.getElementById('btn-reset').addEventListener('click', () => {
+        criteria = JSON.parse(JSON.stringify(DEFAULT_CRITERIA));
+        alternatives = JSON.parse(JSON.stringify(DEFAULT_ALTERNATIVES));
+        activePreset = 'S0';
+        updatePresetPills();
+        renderCriteria();
+        renderMatrix();
+        recalculateAndRender();
+      });
+
+      document.getElementById('btn-add-alt').addEventListener('click', () => {
+        const nextNum = alternatives.length + 1;
+        alternatives.push({
+          code: `A${nextNum}`,
+          name: `Laptop Kandidat ${nextNum}`,
+          values: [11.500, 15000, 16, 512, 50, 1.40]
+        });
+        renderMatrix();
+        recalculateAndRender();
+      });
+
+      // Assumption drawer toggle
+      const btnToggleNotes = document.getElementById('btn-toggle-notes');
+      const assumptionDrawer = document.getElementById('assumption-drawer');
+      const notesChevron = document.getElementById('notes-chevron');
+      btnToggleNotes.addEventListener('click', () => {
+        const expanded = btnToggleNotes.getAttribute('aria-expanded') === 'true';
+        btnToggleNotes.setAttribute('aria-expanded', String(!expanded));
+        assumptionDrawer.hidden = expanded;
+        notesChevron.style.transform = expanded ? 'rotate(0deg)' : 'rotate(180deg)';
+      });
+
+      // Audit tabs
+      const auditTabs = document.querySelectorAll('.audit-tab');
+      const auditPanels = document.querySelectorAll('.audit-panel');
+      auditTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          auditTabs.forEach(t => {
+            t.setAttribute('aria-selected', 'false');
+            t.setAttribute('tabindex', '-1');
+            t.className = 'audit-tab px-gutter-md py-gutter-xs rounded-sm bg-transparent text-light-on-surface-variant border border-transparent hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change';
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.setAttribute('tabindex', '0');
+          tab.className = 'audit-tab px-gutter-md py-gutter-xs rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change';
+
+          const targetId = tab.getAttribute('aria-controls');
+          auditPanels.forEach(p => {
+            p.hidden = p.id !== targetId;
+          });
+        });
+      });
+
+      // Export CSV preview modal
+      const csvModal = document.getElementById('csv-modal');
+      const csvPreviewText = document.getElementById('csv-preview-text');
+      const csvCopyFeedback = document.getElementById('csv-copy-feedback');
+
+      document.getElementById('btn-export-csv').addEventListener('click', () => {
+        if (!lastResults) return;
+        const header = 'Peringkat,Kode,Alternatif,Benefit,Cost,Nilai_yi';
+        const rows = lastResults.ranked.map((r, i) =>
+          `${i + 1},${r.code},"${r.name}",${r.benefit.toFixed(4)},${r.cost.toFixed(4)},${r.yi.toFixed(4)}`
+        );
+        csvPreviewText.textContent = [header, ...rows].join('\n');
+        csvCopyFeedback.hidden = true;
+        csvModal.hidden = false;
+      });
+
+      document.getElementById('btn-close-csv').addEventListener('click', () => {
+        csvModal.hidden = true;
+      });
+
+      document.getElementById('btn-copy-csv').addEventListener('click', () => {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(csvPreviewText.textContent).then(() => {
+            csvCopyFeedback.hidden = false;
+          }).catch(() => {
+            csvCopyFeedback.hidden = false;
+          });
+        } else {
+          csvCopyFeedback.hidden = false;
+        }
+      });
+
+      // Initial render
+      renderCriteria();
+      renderMatrix();
+      recalculateAndRender();
+    })();
+  </script>
+
+
+</body></html>
